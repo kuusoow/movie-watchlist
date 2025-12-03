@@ -2,7 +2,7 @@
     box-sizing: border-box;
     padding: 0;
     margin: 0 auto;
-    width: 500px;
+    width: 400px;
     height: 799px;
     font-family: "Inter", sans-serif;
     border: 1px solid red;
@@ -10,7 +10,7 @@
     
 }
 .hero{
-    width: 450px;
+    width: 400px;
     height: 280px;
     position: relative;
     
