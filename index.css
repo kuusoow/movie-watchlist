@@ -1,16 +1,17 @@
 .container{
     box-sizing: border-box;
     padding: 0;
-    margin: 0 auto;
-    width: 400px;
-    height: 799px;
-    font-family: "Inter", sans-serif;
-    border: 1px solid red;
-    background-color: #fff;
+   font-family: "Inter", sans-serif;
+    margin:0 auto;
+    background-color: #fff; 
+    max-width: 430px;
+    /* width: 100%; */
+
+
     
 }
 .hero{
-    width: 400px;
+    width: 100%;
     height: 280px;
     position: relative;
     
@@ -23,14 +24,12 @@
     height: 90%;
     background-size: cover;
     background-repeat: no-repeat;
-
-  
- 
-  
-
 }
 
 body{
+    font-family: "Inter", sans-serif;
+    margin: 0;
+    padding: 0;
     background-color: black;
 }
 .hero-text{
@@ -39,40 +38,40 @@ body{
     position: absolute;
     top: 40%;
     display: flex;
-    align-items: center;
+    align-items: center !important;
 justify-content: space-between;
-gap: 2.5em;
+gap: 1.25em;
 
     
 }
 .hero-text h1{
-    font-size: 2.65em;
-    padding-left: 1em;
+    font-size: 1.5em;
+    padding-left: 0.65em;
     font-weight: 900;
     line-height: 23.8px;
 letter-spacing: -4.5;
 
 
 }
-.hero-text button{
-    font-size: 0.875rem;
-    background:none;
-    border: none;
+a{
+    font-size: 1rem;
     color: white;
     font-weight: bold;
-      line-height: 20px;
-letter-spacing:0;
+      color: white;
+    text-decoration: none;
 }
+
 .hero-input{
     display: flex;
-    /* padding:0 3em; */
+    
+    
       margin-left: 2.2rem;
       margin-top: -1em;
-     
+     gap: 0;
 }
 input{
     position: relative;
-    /* padding: 0.7em 7em; */
+    padding: 0.6em 2em;
     border: 1px solid #E0E0E0;
     border-radius: 4px;
    
@@ -80,7 +79,7 @@ input{
 }
 .hero-input i{
     position: absolute;
-    left: 5%;
+    left: 7%;
     
     padding: 12px;
   
@@ -93,4 +92,90 @@ input{
       padding:7px 30px;
       
       
+}
+.films{
+    display:flex;
+    flex-direction: column;
+    margin-top: 16px;
+   
+    
+}
+.flim{
+    display: flex;
+    border-bottom: 2px solid #E5E7EB;
+margin-bottom: 1em;
+    
+    
+    
+}
+.flim-thumbnail{
+    width: 99px;
+    height: 147px;
+    padding-left:0.5em ;
+}
+.title-rate{
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin-bottom: 0;
+}
+.title-rate i{
+    color: #FEC654;
+    font-size: 0.75em;
+    margin-bottom: 0;
+}
+.title-rate h1{
+    font-size: 1.12rem;
+    font-weight: 500;
+    color: black;
+    padding-left: 0.5em;
+    
+}
+.title-rate span ,.flim-details h4 , .flim-details h5{
+font-size: 0.75em;
+color: #111827;
+font-weight: 300;
+
+}
+.title-rate span{
+    margin-bottom: 0;
+}
+
+.flim-details {
+    display: flex;
+    padding-left: 0.5em;
+    align-items: center;
+    margin-top: 0;
+
+}
+.flim-details i{
+   background-color: #212121;
+   border-radius: 50%;
+   color: white;
+   padding: 2px 1px;
+   font-weight: 300;
+    font-size: 0.6em;
+    margin-left: 0.8rem;
+}
+
+.flim-details button{
+    background:none;
+    border: none;
+    font-size: 0.75em;
+    margin-left: 0;
+    padding-left: 0.2em;
+    margin-top: 0;
+}
+.description {
+    font-size: 0.8rem;
+    padding-left: 0.5rem;
+margin-top: 0;
+font-weight: 400;
+}
+
+@media(min-width:800px){
+.container{
+    width:1000px ;
+     margin:0 auto;
+}
 }
